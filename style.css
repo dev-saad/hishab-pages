@@ -1,0 +1,5 @@
+body{font-family:system-ui,"Hind Siliguri",sans-serif;max-width:40rem;margin:0 auto;padding:1.25rem;line-height:1.6;color:#1c1917;background:#fff}
+input,button{font:inherit;width:100%;box-sizing:border-box;padding:.75rem;margin:.35rem 0;border-radius:.6rem;border:1px solid #bbb}
+button{background:#b91c1c;color:#fff;border:0}button:disabled{opacity:.5}
+#status{font-weight:600}
+input.check{width:auto;margin-right:.4rem}
